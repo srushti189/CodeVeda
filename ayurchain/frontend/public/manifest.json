@@ -1,0 +1,17 @@
+{
+  "name": "AyurChain",
+  "short_name": "AyurChain",
+  "description": "Blockchain Ayurvedic Traceability",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#065f46",
+  "theme_color": "#065f46",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
